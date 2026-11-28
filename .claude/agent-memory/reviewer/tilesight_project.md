@@ -1,5 +1,5 @@
 ---
-name: superbuilders_project
+name: tilesight_project
 description: OSMO-style math game — known issues from codebase reviews (2026-03-11 through 2026-03-15)
 type: project
 ---
