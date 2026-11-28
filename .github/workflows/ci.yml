@@ -49,8 +49,7 @@ jobs:
   e2e:
     name: E2E Tests
     needs: quality
-    # Playwright 1.58 has no WebKit build for Ubuntu 26.04 (current ubuntu-latest)
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
