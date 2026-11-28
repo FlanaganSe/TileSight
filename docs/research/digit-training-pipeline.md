@@ -10,7 +10,7 @@ scripts, Kaggle notebook, and agent memory. Read-only. No source files modified.
 ### What Exists
 
 The digit-training project is a standalone Python ML pipeline (separate from the
-superbuilders repo) that produces the ONNX model deployed to the app. The repo is
+TileSight repo) that produces the ONNX model deployed to the app. The repo is
 located at `/Users/seanflanagan/proj/digit-training`.
 
 **Non-venv tracked files:**
@@ -60,7 +60,7 @@ The most recent training run is **train3**. It is the current deployed model.
 - Training: **150 epochs on Kaggle P100** (~3.3 hours)
 - Dataset: ~1248 source images, 3x Roboflow augmentation -> ~5000 training images
 - ONNX: **10.6 MB**, output shape `[1, 40, 8400]`, opset 17, float32
-- Deployed to: `~/proj/superbuilders/public/models/digit-tiles.onnx`
+- Deployed to: `public/models/digit-tiles.onnx` in the TileSight repo
 - Backup: `digit-tiles.onnx.pre-train3` (the train2 model)
 
 ---
@@ -144,7 +144,7 @@ The most recent training run is **train3**. It is the current deployed model.
 - `docs/training.md:438-461`
 
 **Step 12 -- Deploy**
-- `cp best.onnx ~/proj/superbuilders/public/models/digit-tiles.onnx`
+- `cp best.onnx <TileSight repo>/public/models/digit-tiles.onnx`
 - App uses StaleWhileRevalidate -- overwriting same filename is safe
 - `docs/training.md:468-487`
 
