@@ -14,6 +14,8 @@ An educational math and spelling game for children ages 4-8. Kids solve problems
 
 A custom YOLO11n model runs entirely in the browser via WebAssembly in a dedicated Web Worker. The iPad's rear camera captures frames, the model identifies which tiles are visible, and the game engine checks the answer — all on-device. Camera frames never leave the browser.
 
+[Teaching a camera to read tiles](https://flanagansean.com/blog/training-yolo-for-tile-recognition/) explains why the model kept misreading 3s even as training loss dropped.
+
 Five game modes: **Addition**, **Subtraction**, **Missing Part**, **Make 10**, and **Spelling**.
 
 ## Getting started
